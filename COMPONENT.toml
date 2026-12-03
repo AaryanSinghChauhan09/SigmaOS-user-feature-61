@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-user-feature-61"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-user-feature-61"
+description = "SigmaOS sigmaos-user-feature-61 component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "master"
+docs = "github-wiki"
