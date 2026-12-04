@@ -10,3 +10,9 @@ description = "SigmaOS sigmaos-user-feature-61 component"
 category = "sigmaos"
 branch = "master"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-user-feature-58"
+date = "2026-12-04"
+note = "Generated duplicate of SigmaOS-user-feature-58 (identical implementation modulo numbering); repo archived (reversible via unarchive)."
